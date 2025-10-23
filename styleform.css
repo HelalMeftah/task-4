@@ -1,0 +1,18 @@
+form{
+    background-color: aqua
+    
+}
+
+input{
+    background-color: ;
+}
+fieldset{
+    width: 300px;
+}
+ button{
+    border: none;
+    background-color: red;
+    font-weight: bold;
+    width: 100px;
+    height: 100px;
+ }

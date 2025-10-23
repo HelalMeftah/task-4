@@ -1,0 +1,17 @@
+td{
+    border: 3px solid black;
+}
+
+table{
+    background-color: rgb(196, 99, 147);
+    width: 300px;
+    padding: 5px;
+    text-align: center;
+}
+ button{
+    border: none;
+    background-color: red;
+    font-weight: bold;
+    width: 100px;
+    height: 100px;
+ }
